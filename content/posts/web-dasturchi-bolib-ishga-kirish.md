@@ -17,7 +17,7 @@ O'z ustingizda ishlashda ikkita asosiy tayanch nuqtasi mavjud. Birinchisi — am
 
 ## Ta'lim va amaliyot strategiyasi
 
-Agar vaqtingiz cheklangan bo'lsa, [Coding Bootcamplari](https://ru.wikipedia.org/wiki/Boot_Camp) qisqa muddatda intensiv bilim olish uchun ayni muddao. O'zimizda ham [o'zbek tilida bootcamp](http://pdp.uz/bootcampda-dasturlashni-o%CA%BBrganing/) imkoniyatlari mavjud. Agar o'zingiz mustaqil o'rganishni istasangiz, YouTube kanallari [Farxod aka](https://www.youtube.com/user/Farkhod1982) va [Muhammadjavohir](https://www.youtube.com/channel/UCVkIqOM_hAlOPnpzWoijFJw) taqdim etayotgan darsliklardan unumli foydalaning.
+Agar vaqtingiz cheklangan bo'lsa, [Coding Bootcamplari](https://ru.wikipedia.org/wiki/Boot_Camp) qisqa muddatda intensiv bilim olish uchun ayni muddao. O'zimizda ham o'zbek tilida bootcamp imkoniyatlari mavjud. Agar o'zingiz mustaqil o'rganishni istasangiz, YouTube kanallari [Farxod aka](https://www.youtube.com/user/Farkhod1982) va [Muhammadjavohir](https://www.youtube.com/channel/UCVkIqOM_hAlOPnpzWoijFJw) taqdim etayotgan darsliklardan unumli foydalaning.
 
 ## Texnik ko'nikmalar va vositalar
 

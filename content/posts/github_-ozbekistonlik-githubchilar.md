@@ -22,3 +22,5 @@ Mazkur maqolaning asosiy maqsadi – o'zbekistonlik dasturchilarning GitHub sahi
 Agar sizda qiziqarli loyiha bo'lsa, uning GitHub havolasini ham qo'shib, qisqacha tavsif yozib qoldiring. Bu orqali siz nafaqat o'z loyihangizni targ'ib qilasiz, balki boshqa o'zbekistonlik dasturchilar bilan fikr almashish, kodlarni muhokama qilish yoki kelajakda birgalikda loyihalar ustida ishlash imkoniga ega bo'lasiz.
 
 Xulosa qilib aytganda, GitHub – bu shunchaki kodlar ombori emas, balki professional o'sish uchun eng yaxshi platformadir. Keling, O'zbekistonning IT salohiyatini birgalikda ko'rsatamiz! Faol bo'ling va o'z hissangizni qo'shing.
+
+Git bilan endi tanishayotganlar uchun: [Git va GitHub nima](/blog/git-va-github-nima).

@@ -9,7 +9,7 @@ tags: ["dasturlash", "web-dasturlash", "it-ta'lim", "dasturchi-bolish", "karyera
 wordCount: 276
 ---
 
-IT sohasi bugungi kunda eng tez rivojlanayotgan va yuqori daromad keltiradigan yo'nalishlardan biridir. Dasturchi bo'lish — bu bir kunlik ish emas, balki doimiy izlanish va amaliyot talab qiladigan bosqichma-bosqich jarayondir. Agar siz ham texnologiyalar olamiga kirib kelmoqchi bo'lsangiz, avvalo qaysi yo'nalish sizga yaqinroq ekanini aniqlab olishingiz lozim. [Sherali Turdiyev](http://dasturchi.uz/plangs/dasturchi-bolishning-6-yoli/) ta'kidlaganidek, dasturlashda tizimli yondashuv juda muhim.
+IT sohasi bugungi kunda eng tez rivojlanayotgan va yuqori daromad keltiradigan yo'nalishlardan biridir. Dasturchi bo'lish — bu bir kunlik ish emas, balki doimiy izlanish va amaliyot talab qiladigan bosqichma-bosqich jarayondir. Agar siz ham texnologiyalar olamiga kirib kelmoqchi bo'lsangiz, avvalo qaysi yo'nalish sizga yaqinroq ekanini aniqlab olishingiz lozim. Sherali Turdiyev ta'kidlaganidek, dasturlashda tizimli yondashuv juda muhim.
 
 ## Asosiy ko'nikmalarni shakllantirish
 

@@ -9,7 +9,7 @@ tags: ["bill-gates", "microsoft", "dasturlash", "it-tarixi", "muvaffaqiyat"]
 wordCount: 294
 ---
 
-Zamonaviy kompyuter texnologiyalari rivojiga ulkan hissa qo'shgan insonlar haqida so'z ketganda, birinchi bo'lib xayolga keladigan ism bu — Uilyam Genri Geyts III, ya'ni butun dunyoga tanilgan Bill Geytsdir. Uning hayoti oddiy dasturlash ishqibozligidan boshlanib, global korporatsiyaga aylangan Microsoft kompaniyasining barpo etilishigacha bo'lgan qiziqarli yo'lni bosib o'tdi. [Akmal Khudayberganov](http://items.itportal.uz/it-shaxslar/bill-gates-haqida-faktlar/) tomonidan keltirilgan ma'lumotlar uning nafaqat biznesmen, balki g'ayrioddiy shaxs ekanligini ko'rsatadi.
+Zamonaviy kompyuter texnologiyalari rivojiga ulkan hissa qo'shgan insonlar haqida so'z ketganda, birinchi bo'lib xayolga keladigan ism bu — Uilyam Genri Geyts III, ya'ni butun dunyoga tanilgan Bill Geytsdir. Uning hayoti oddiy dasturlash ishqibozligidan boshlanib, global korporatsiyaga aylangan Microsoft kompaniyasining barpo etilishigacha bo'lgan qiziqarli yo'lni bosib o'tdi. Akmal Khudayberganov tomonidan keltirilgan ma'lumotlar uning nafaqat biznesmen, balki g'ayrioddiy shaxs ekanligini ko'rsatadi.
 
 ## Ilk qadamlar va dasturlashga bo'lgan muhabbat
 
@@ -22,6 +22,8 @@ Garvard universitetida o'qish jarayoni Geyts uchun biroz zerikarli tuyulgan. U v
 ## Xayriya va kelajak qarashlari
 
 Bill Geyts nafaqat biznesmen, balki dunyodagi eng yirik xayriyachi hisoblanadi. U o'z boyligining milliardlab qismini sog'liqni saqlash va ta'lim sohalariga yo'naltirdi. Garchi u dastlab Internetning kelajagiga shubha bilan qaragan bo'lsa-da, keyinchalik ushbu texnologiya Microsoft rivojining asosiy qismiga aylandi. U yozgan "Kelajakka yo'l" kitobi texnologiyalar jamiyatga qanday ta'sir qilishini bashorat qilgan muhim asarlardan biridir.
+
+Geyts va Jobs raqobati haqida film ham olingan: [dasturchilar uchun filmlar va seriallar](/blog/dasturchilar-uchun-filmlar-va-seriallar) ro'yxatiga qarang.
 
 ## Xulosa
 

@@ -13,7 +13,7 @@ Bugungi kunda IT sohasi dunyodagi eng tez rivojlanayotgan yo'nalishlardan biri h
 
 ## Til to'sig'i va dasturlashdagi qiyinchiliklar
 
-Dasturchi bo'lish jarayoni doimiy izlanish va yangi bilimlarni o'zlashtirishni talab qiladi. Dasturlashdagi muammolarni hal qilishda sizga yordam beradigan eng sifatli manbalarning aksariyati ingliz tilida yozilgan. [Azamat Xodjakov](http://azamat.uz/nega-faqat-ozbek-tilini-bilgan-holda-dasturchi-bolish-mumkin-emas/) ta'kidlaganidek, o'zbek tilidagi resurslar hozircha yetarli emas. Agar siz faqat o'zbek tilida izlansangiz, ma'lumotlar bazasi cheklanganligi sababli professional o'sish jarayoni o'nlab yillarga cho'zilishi mumkin.
+Dasturchi bo'lish jarayoni doimiy izlanish va yangi bilimlarni o'zlashtirishni talab qiladi. Dasturlashdagi muammolarni hal qilishda sizga yordam beradigan eng sifatli manbalarning aksariyati ingliz tilida yozilgan. Azamat Xodjakov ta'kidlaganidek, o'zbek tilidagi resurslar hozircha yetarli emas. Agar siz faqat o'zbek tilida izlansangiz, ma'lumotlar bazasi cheklanganligi sababli professional o'sish jarayoni o'nlab yillarga cho'zilishi mumkin.
 
 ## O'rganish uchun eng yaxshi manbalar
 

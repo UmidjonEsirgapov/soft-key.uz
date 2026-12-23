@@ -13,9 +13,9 @@ IT (Axborot texnologiyalari) atamasi bugungi kunda global darajada qabul qilinga
 
 ## Tarjima sohasidagi amaliyot va qiyinchiliklar
 
-Turli sohalarda, xususan, tibbiyot va elektrotexnika mahsulotlarida o'zbek tilidagi qo'llanmalar majburiy tus oldi. Masalan, maishiy texnikalarni tarjima qilishda [Hamza Foziljonov](http://foziljonov.uz/it-uzbek-translations/) kabi mutaxassislar texnik atamalarni mahalliy muhitga moslashtirishda faol ishtirok etmoqda. Biroq, "mashina" so'zi o'rniga "jihoz" kabi muqobillarni izlash jarayonida ba'zida sun'iylik yuzaga keladi.
+Turli sohalarda, xususan, tibbiyot va elektrotexnika mahsulotlarida o'zbek tilidagi qo'llanmalar majburiy tus oldi. Masalan, maishiy texnikalarni tarjima qilishda Hamza Foziljonov kabi mutaxassislar texnik atamalarni mahalliy muhitga moslashtirishda faol ishtirok etmoqda. Biroq, "mashina" so'zi o'rniga "jihoz" kabi muqobillarni izlash jarayonida ba'zida sun'iylik yuzaga keladi.
 
-Microsoft va Google kabi gigantlar o'z mahsulotlarini [o'zbekchalashtirilgan](http://www.microsoft.com/uz-latn-uz/download/office.aspx) ko'rinishga keltirishga urinmoqda. Biroq, Microsoft'ning tarjima uslubi, xususan, infinitiv shakldagi fe'llar va qo'shtirnoqlar bilan bog'liq qoidalar ko'plab bahslarga sabab bo'lmoqda. Bu borada batafsil ma'lumot olish uchun [ushbu](http://www.microsoft.com/Language/en-us/default.aspx) portalga murojaat qilish mumkin.
+Microsoft va Google kabi gigantlar o'z mahsulotlarini [o'zbekchalashtirilgan](http://www.microsoft.com/uz-latn-uz/download/office.aspx) ko'rinishga keltirishga urinmoqda. Biroq, Microsoft'ning tarjima uslubi, xususan, infinitiv shakldagi fe'llar va qo'shtirnoqlar bilan bog'liq qoidalar ko'plab bahslarga sabab bo'lmoqda.
 
 ## Google va hamjamiyat hissasi
 

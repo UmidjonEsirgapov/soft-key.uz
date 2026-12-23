@@ -21,7 +21,7 @@ Ishingizni osonlashtirish uchun [Bootstrapni](https://getbootstrap.com/) yoki [M
 
 ## 3. WordPress va hosting
 
-Natija ko'rish motivatsiyani oshiradi. [WordPress](https://uz.wordpress.org/news/) yordamida tezkor saytlar yasab ko'ring. O'zingiz yaratgan [veb sahifa](http://muhammadxalil.uz/)ni internetga chiqarish uchun esa [aHost](http://ahost.uz/) xizmatlaridan foydalanib, domen va xosting tushunchalarini amalda mustahkamlang.
+Natija ko'rish motivatsiyani oshiradi. [WordPress](https://uz.wordpress.org/news/) yordamida tezkor saytlar yasab ko'ring. O'zingiz yaratgan veb sahifani internetga chiqarish uchun esa [aHost](http://ahost.uz/) xizmatlaridan foydalanib, domen va xosting tushunchalarini amalda mustahkamlang.
 
 ## 4. Backend va Frontend rivoji
 
@@ -29,7 +29,7 @@ Professional darajaga chiqish uchun Backendda Django yoki Node.js (Express) ni o
 
 ## 5. DevOps va kelajak
 
-Zamonaviy dasturchi Docker va CI/CD jarayonlaridan xabardor bo'lishi shart. Bu sizning loyihalaringizni sifatli yetkazib berishga xizmat qiladi. Ko'proq ma'lumot olish uchun [Muhammadxalil](https://muhammadxalil.uz/2019/12/28/2020-yilda-junior-full-stack-dasturchi-bolish-yol-xaritasi/) blogini kuzatib boring.
+Zamonaviy dasturchi Docker va CI/CD jarayonlaridan xabardor bo'lishi shart. Bu sizning loyihalaringizni sifatli yetkazib berishga xizmat qiladi.
 
 ## Xulosa
 

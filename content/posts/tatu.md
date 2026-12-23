@@ -15,11 +15,13 @@ Toshkent Axborot Texnologiyalari Universiteti (TATU) O'zbekistondagi AKT sohasid
 
 Universitet 2002-yilda Prezident Farmoniga binoan zamonaviy universitet maqomini oldi. Bugungi kunda TATU tarkibida ko'plab fakultet va kafedralar faoliyat yuritadi. O'quv jarayonida bakalavriat va magistratura bosqichlarida zamonaviy AKT yo'nalishlari bo'yicha sifatli ta'lim beriladi. Universitetning Qarshi, Nukus, Samarqand, Urganch va Farg'ona shaharlarida mintaqaviy filiallari mavjud bo'lib, bu hududlardagi yoshlarga ham texnologik ta'lim olish imkonini beradi.
 
-Ta'lim sifati xalqaro standartlarga moslashtirilgan bo'lib, universitet Janubiy Koreya, Yaponiya va Hindiston kabi davlatlarning nufuzli ilmiy markazlari bilan hamkorlik qiladi. Bu hamkorlik doirasida zamonaviy laboratoriyalar va Cisco mintaqaviy akademiyasi kabi o'quv markazlari tashkil etilgan. Talabalar o'z bilimlarini [www.dilib.uz](http://www.dilib.uz/) hamda [www.natlib.uz](http://www.natlib.uz/) resurslari orqali boyitishlari mumkin.
+Ta'lim sifati xalqaro standartlarga moslashtirilgan bo'lib, universitet Janubiy Koreya, Yaponiya va Hindiston kabi davlatlarning nufuzli ilmiy markazlari bilan hamkorlik qiladi. Bu hamkorlik doirasida zamonaviy laboratoriyalar va Cisco mintaqaviy akademiyasi kabi o'quv markazlari tashkil etilgan. Talabalar o'z bilimlarini [www.natlib.uz](http://www.natlib.uz/) resurslari orqali boyitishlari mumkin.
 
 ## Raqamli boshqaruv va ilmiy faoliyat
 
 Universitet boshqaruv tizimi ham to'liq raqamlashtirilgan. Xususan, [www.decanat.tuit.uz](http://www.decanat.tuit.uz/) orqali o'quv jarayoni nazorat qilinsa, [www.dcs.tuit.uz](http://www.dcs.tuit.uz/) tizimi hujjat almashinuvi va ijro intizomini tartibga soladi. Shuningdek, talabalarning ilmiy ishlarini tekshirish uchun zamonaviy antiplagiat tizimlaridan foydalaniladi.
+
+Kirish imtihoniga tayyorlanayotgan bo'lsangiz, [DTM testi ballari va 3 oylik reja](/blog/universitetga-kirish-uchun-dtm-testlariga-qanday-tayyorlanish-kerak) maqolasini ham o'qing.
 
 ## Xulosa
 

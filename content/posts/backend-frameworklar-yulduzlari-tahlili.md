@@ -22,6 +22,8 @@ Dasturlash olamida backend frameworklarning mashhurligini baholashda ko'pincha G
 
 Ushbu tahlilni yanada chuqurroq o'rganish va o'z ko'zingiz bilan ko'rish uchun [Top 10 Backend Frameworks GitHub Star History](https://star-history.com/#laravel/laravel&django/django&spring-projects/spring-boot&tiangolo/fastapi&pallets/flask&nestjs/nest&expressjs/express&rails/rails&meteor/meteor&koajs/koa&Date) sahifasidan foydalandim. Bu instrument sizga frameworklarning yillar davomida qanday mashhurlikka erishganini aniq grafiklarda ko'rish imkonini beradi.
 
+Backend asoslarini takrorlash uchun [API nima](/blog/api-nima) maqolasini o'qing.
+
 ## Xulosa
 
 Texnologiya dunyosi juda tez o'zgaradi. Bugungi kunda mashhur bo'lgan framework ertaga o'z o'rnini yangisiga bo'shatib berishi mumkin. Agar siz backend yo'nalishini tanlamoqchi bo'lsangiz, nafaqat hozirgi talabga, balki trendning qaysi tomonga qarab ketayotganiga e'tibor qaratishingiz zarur. FastAPI va NestJS kabi vositalar kelajak uchun yaxshi tanlov bo'lishi mumkin, ammo klassiklar o'z o'rnida qolishda davom etadi.

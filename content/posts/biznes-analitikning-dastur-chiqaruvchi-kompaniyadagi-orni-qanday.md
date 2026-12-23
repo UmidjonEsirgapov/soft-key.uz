@@ -9,7 +9,7 @@ tags: ["biznes-analiz", "it-menejment", "dasturlash", "loyiha-boshqaruvi", "kare
 wordCount: 248
 ---
 
-Dasturiy ta'minot yaratish jarayonida biznes analitiklar ko'pincha e'tibordan chetda qoladigan, ammo loyihaning muvaffaqiyati uchun poydevor hisoblanadigan mutaxassislardir. Ular biznes maqsadlari bilan texnik jamoa o'rtasidagi asosiy ko'prik vazifasini bajaradi. Agar siz ushbu yo'nalishda magistratura bosqichida o'qishni rejalashtirayotgan bo'lsangiz, avvalo ularning professional doirasini chuqurroq anglab olishingiz zarur. Batafsilroq ma'lumot uchun [Iskandar Ashurov](http://dasturchi.uz/plangs/theory/biznes-analitikning-dastur-chiqaruvchi-kompaniyadagi-orni-qanday/) tahlillariga murojaat qilishingiz mumkin.
+Dasturiy ta'minot yaratish jarayonida biznes analitiklar ko'pincha e'tibordan chetda qoladigan, ammo loyihaning muvaffaqiyati uchun poydevor hisoblanadigan mutaxassislardir. Ular biznes maqsadlari bilan texnik jamoa o'rtasidagi asosiy ko'prik vazifasini bajaradi. Agar siz ushbu yo'nalishda magistratura bosqichida o'qishni rejalashtirayotgan bo'lsangiz, avvalo ularning professional doirasini chuqurroq anglab olishingiz zarur.
 
 ## Biznes analitik nimalar bilan shug'ullanadi?
 

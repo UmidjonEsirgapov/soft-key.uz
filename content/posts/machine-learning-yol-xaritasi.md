@@ -1,15 +1,29 @@
 ---
-title: "Machine learning'ni noldan o'rganish: bosqichma-bosqich reja"
+title: "Machine learning nima va uni noldan qanday o'rganish kerak"
 slug: "machine-learning-yol-xaritasi"
-description: "Machine learning'ni noldan o'rganmoqchimisiz? Python, matematika, asosiy algoritmlar, kutubxonalar va portfolio loyihalar bo'yicha amaliy yo'l xaritasi."
+description: "Machine learning nima, qanday turlari bor va uni noldan o'rganish rejasi: Python, matematika, asosiy algoritmlar, kutubxonalar va portfolio loyihalar."
 date: "2026-11-01"
-updatedAt: "2026-11-01"
+updatedAt: "2026-12-23"
 categories: ["suniy-intellekt", "oquv-kurslar"]
 tags: ["machine learning", "python", "sun'iy intellekt", "yo'l xaritasi", "data science"]
-wordCount: 659
+wordCount: 766
 ---
 
 Machine learning (ML) mutaxassislari bugun eng ko'p izlanadigan IT kadrlardan biri. Lekin bu yo'nalishga kirmoqchi bo'lganlar ko'pincha bir xil savolga duch keladi: qayerdan boshlash kerak, qancha matematika kerak va nimani o'rganish shart emas? Quyida amaliyotga yo'naltirilgan, bosqichma-bosqich reja keltirilgan.
+
+## Machine learning nima?
+
+**Machine learning** (mashinali o'qitish) — kompyuterga qoidalarni qo'lda yozib bermasdan, uni misollar orqali o'rgatish usuli. Masalan, spam filtriga "spam mana bunday bo'ladi" deb qoida yozilmaydi. Unga minglab spam va oddiy xatlar ko'rsatiladi, farqini u o'zi topadi.
+
+Uchta asosiy turi bor:
+
+| Turi | Qanday o'rganadi | Misol |
+|---|---|---|
+| O'qituvchili (*supervised*) | To'g'ri javobi bor misollardan | Uy narxini bashorat qilish |
+| O'qituvchisiz (*unsupervised*) | Javobsiz ma'lumotdagi o'xshashlikdan | Mijozlarni guruhlash |
+| Mustahkamlab o'rganish (*reinforcement*) | Harakati uchun mukofot yoki jarimadan | O'yin o'ynaydigan dastur, robot |
+
+Machine learning sun'iy intellektning bir qismi, [neyron tarmoqlar](/blog/neyron-tarmoq-nima) esa machine learning usullaridan biri.
 
 ## Bu yo'l kimga mos?
 
@@ -17,7 +31,7 @@ ML matematik fikrlash, sabr va eksperiment qilishni yoqtiradiganlar uchun. Bu ye
 
 ## 1-bosqich: Python va dasturlash asoslari
 
-ML'da asosiy til — Python. Quyidagilarni ishonch bilan bilishingiz kerak:
+ML'da asosiy til — [Python](/blog/python-nima). Quyidagilarni ishonch bilan bilishingiz kerak:
 
 *   o'zgaruvchilar, shartlar, sikllar, funksiyalar;
 *   ro'yxat, lug'at va to'plam bilan ishlash;

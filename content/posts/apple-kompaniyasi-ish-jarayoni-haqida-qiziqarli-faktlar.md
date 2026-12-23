@@ -21,7 +21,7 @@ Apple'da yangi ish boshlagan mutaxassislarni g'ayritabiiy sinov kutib turishi mu
 
 ## Ish tartibi va qiyinchiliklar
 
-Apple'da an'anaviy ofis ishidan farqli o'laroq, qat'iy ish grafigi mavjud emas. Biroq, bu erkinlik degani emas. Aksincha, ish yuklamasi juda yuqori bo'lib, xodimlar tushlikda, dam olish kunlarida yoki tunda ham ishlashga tayyor turishlari kerak. Tungi vaqtda ofisga pizza yoki yengil taomlar buyurtma qilinishi odatiy hol hisoblanadi. Kompaniya ichidagi ish jarayoni haqida batafsilroq ma'lumotlarni [akmx](http://items.itportal.uz/kompaniya/apple-kompaniyasi-ish-jarayoni-haqida-qiziqarli-faktlar/) sahifasidan o'qib olishingiz mumkin.
+Apple'da an'anaviy ofis ishidan farqli o'laroq, qat'iy ish grafigi mavjud emas. Biroq, bu erkinlik degani emas. Aksincha, ish yuklamasi juda yuqori bo'lib, xodimlar tushlikda, dam olish kunlarida yoki tunda ham ishlashga tayyor turishlari kerak. Tungi vaqtda ofisga pizza yoki yengil taomlar buyurtma qilinishi odatiy hol hisoblanadi.
 
 ## Xulosa
 

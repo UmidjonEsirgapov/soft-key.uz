@@ -16,13 +16,15 @@ Dasturlash olamiga kirib kelgan har bir mutaxassis vaqt o'tishi bilan o'z daraja
 1. **Yangi dasturlash tillarini o'rganing:** Faqat bitta texnologiya bilan cheklanib qolmang. Turlicha arxitekturaga ega tillarni o'rganish fikrlash doirangizni kengaytiradi.
 2. **Qidiruv tizimlaridan samarali foydalanish:** Google va boshqa platformalarda to'g'ri so'rovlar yuborish, murakkab muammolarni topish va yechim izlash — har qanday dasturchining asosiy quroli.
 3. **Tajriba almashish:** Boshqalarga yordam berish o'z bilimingizni mustahkamlashning eng yaxshi usulidir. Jamoaviy loyihalarda faol bo'ling.
-4. **Doimiy amaliyot:** Nazariyani amaliyot bilan bog'lang. [Abdulaziz Qodirov](http://dasturchi.uz/plangs/theory/boshlangich-developerdan-yuqoriroq-darajaga-yetish-uchun-10-maslahat/) ta'kidlaganidek, amaliyot — muvaffaqiyat kalitidir.
+4. **Doimiy amaliyot:** Nazariyani amaliyot bilan bog'lang. Abdulaziz Qodirov ta'kidlaganidek, amaliyot — muvaffaqiyat kalitidir.
 5. **Eski odatlardan voz kechish:** O'z qoliplaringizga ko'r-ko'rona ishonmang, yangi va samaraliroq yechimlarga ochiq bo'ling.
 6. **Chuqur nazariy bilim:** Dasturlash tili ortidagi mexanizmlarni, ma'lumotlar bazasi va tarmoq protokollarini o'rganing.
 7. **Kod sifatiga e'tibor:** Tajribali dasturchilarning kodlarini tahlil qiling va "toza kod" (clean code) yozish uslublarini o'zlashtiring.
 8. **Murakkab mavzularni o'zlashtirish:** O'z sohangizdagi fundamental tushunchalarni chuqur o'rganib, mutaxassislikka ega bo'ling.
 9. **O'z ustingizda ishlash:** Dasturlashni shunchaki ish emas, balki rivojlanish jarayoni deb qabul qiling.
 10. **Kasbdan zavq olish:** Ishingizga bo'lgan muhabbat sizni uzoq muddatli qiyinchiliklarni yengib o'tishga undaydi.
+
+Uzoq karyera uchun sog'liq ham kerak: [kompyuter oldida bel, ko'z va qo'lni asrash](/blog/dasturchi-salomatligi-kompyuter-oldida-otirish) bo'yicha maslahatlarni o'qing.
 
 ## Xulosa
 

@@ -25,7 +25,7 @@ Google nafaqat ko'ngilxushlik, balki kundalik muammolarni hal qilishda ham yorda
 
 ## Google'ga muqobil loyihalar
 
-Ba'zan standart qidiruvdan tashqari boshqa ko'rinishdagi interfeyslar qiziq bo'lishi mumkin. Dasturchilar tomonidan yaratilgan [Google Gravity](http://mrdoob.com/projects/chromeexperiments/google-gravity/), [Google Space](http://mrdoob.com/projects/chromeexperiments/google-space/), [Google Sphere](http://mrdoob.com/projects/chromeexperiments/google-sphere/) va [Epic Google](http://www.toobigtouse.com/) kabi loyihalar qidiruv tizimining fizik xususiyatlarini o'zgartiradi. Ushbu qiziqarli eksperimentlar haqida batafsil ma'lumotni [Lazizbek Ergashev](http://texnolife.uz/google-secrets/) blogida topishingiz mumkin.
+Ba'zan standart qidiruvdan tashqari boshqa ko'rinishdagi interfeyslar qiziq bo'lishi mumkin. Dasturchilar tomonidan yaratilgan [Google Gravity](http://mrdoob.com/projects/chromeexperiments/google-gravity/), [Google Space](http://mrdoob.com/projects/chromeexperiments/google-space/), [Google Sphere](http://mrdoob.com/projects/chromeexperiments/google-sphere/) va [Epic Google](http://www.toobigtouse.com/) kabi loyihalar qidiruv tizimining fizik xususiyatlarini o'zgartiradi.
 
 ## Xulosa
 

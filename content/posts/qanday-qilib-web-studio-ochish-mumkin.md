@@ -9,7 +9,7 @@ tags: ["web-studio", "it-biznes", "dasturlash", "biznes-reja", "startup"]
 wordCount: 299
 ---
 
-Bugungi kunda biznesni onlayn makonsiz tasavvur etib bo'lmaydi. Internet rivojlangani sari, korxonalar uchun sifatli veb-saytlar va raqamli xizmatlarga bo'lgan talab ham keskin o'smoqda. Agar siz IT sohasida bilimga ega bo'lsangiz va tadbirkorlik qilishni orzu qilsangiz, [creator_88](http://opennet.uz/itnews/qanday-qilib-web-studio-ochish-mumkin.html) tavsiyalari asosida o'z Web Studiongizni tashkil etishni boshlashingiz mumkin.
+Bugungi kunda biznesni onlayn makonsiz tasavvur etib bo'lmaydi. Internet rivojlangani sari, korxonalar uchun sifatli veb-saytlar va raqamli xizmatlarga bo'lgan talab ham keskin o'smoqda. Agar siz IT sohasida bilimga ega bo'lsangiz va tadbirkorlik qilishni orzu qilsangiz, creator_88 tavsiyalari asosida o'z Web Studiongizni tashkil etishni boshlashingiz mumkin.
 
 ## Boshlang'ich qadamlar va tajriba
 

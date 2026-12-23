@@ -25,7 +25,7 @@ Serverda yuzaga kelgan muammolarni aniqlash uchun Nginx yoki Apache log fayllari
 
 ## 3. Murakkab vositalardan foydalanish
 
-Kod yozish jarayonini tezlashtirish uchun [XDebug](https://blog.thamaraiselvam.com/finally-configured-xdebug-with-sublime-text-3-on-ubuntu-17-04-ea19aff56c67) kabi vositalardan foydalanishni o'rganing. Bu sizga kodni qadamma-qadam tekshirish (step-by-step debug) imkonini beradi. Shuningdek, MySQL bazasidagi sekin bajarilayotgan so'rovlarni aniqlash uchun 'slow query log' sozlamalaridan foydalanish ma'lumotlar bazasi unumdorligini sezilarli darajada oshiradi.
+Kod yozish jarayonini tezlashtirish uchun XDebug kabi vositalardan foydalanishni o'rganing. Bu sizga kodni qadamma-qadam tekshirish (step-by-step debug) imkonini beradi. Shuningdek, MySQL bazasidagi sekin bajarilayotgan so'rovlarni aniqlash uchun 'slow query log' sozlamalaridan foydalanish ma'lumotlar bazasi unumdorligini sezilarli darajada oshiradi.
 
 ## Xulosa
 

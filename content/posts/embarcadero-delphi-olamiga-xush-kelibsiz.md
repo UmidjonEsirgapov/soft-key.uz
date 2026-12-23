@@ -23,7 +23,7 @@ Delphi orqali nafaqat Windows, balki Linux, macOS, iOS va Android platformalari 
 
 ## Amaliyot va hamjamiyat
 
-Nazariy bilimlarni mustahkamlash uchun amaliyot shart. Siz [Delphi Demo dasturlar](https://sourceforge.net/p/radstudiodemos/code/HEAD/tree/branches/) orqali kodlar bilan tanishishingiz, [Alister Christie ning LearnDelphi.Tv](http://learndelphi.tv/) sayti yoki [Embarcaderoning 2 mingga yaqin videolar kutubhonasi](https://www.youtube.com/user/EmbarcaderoTechNet) orqali vizual tarzda o'rganishingiz mumkin. Bundan tashqari, [Delphi.uz](https://delphi.uz) va [Embarcadero Community](https://community.embarcadero.com) kabi platformalarda boshqa dasturchilar bilan fikr almashish imkoniga egasiz.
+Nazariy bilimlarni mustahkamlash uchun amaliyot shart. Siz [Delphi Demo dasturlar](https://sourceforge.net/p/radstudiodemos/code/HEAD/tree/branches/) orqali kodlar bilan tanishishingiz, [Alister Christie ning LearnDelphi.Tv](http://learndelphi.tv/) sayti yoki [Embarcaderoning 2 mingga yaqin videolar kutubhonasi](https://www.youtube.com/user/EmbarcaderoTechNet) orqali vizual tarzda o'rganishingiz mumkin. Bundan tashqari, Delphi.uz va [Embarcadero Community](https://community.embarcadero.com) kabi platformalarda boshqa dasturchilar bilan fikr almashish imkoniga egasiz.
 
 ## Xulosa
 

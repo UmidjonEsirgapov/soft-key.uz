@@ -9,7 +9,7 @@ tags: ["dasturlash", "karyera", "motivatsiya", "farhod-dadajonov", "it-mutaxassi
 wordCount: 252
 ---
 
-Bugungi kunda dasturlash sohasi ko'plab yoshlar uchun orzu qilingan kasb hisoblanadi. [Farhod Dadajonov](http://dasturchi.uz/author/dfarkhod/) o'zining professional yo'li va dasturiy ta'minot olamiga kirib kelishi haqida [erkak.uz](http://www.erkak.uz/men-qanday-qilib-dasturchi-boldim-farhod-dadajonov/) va [dasturchi.uz](http://dasturchi.uz/news/men-qanday-qilib-dasturchi-boldim-farhod-dadajonov/) saytlari orqali batafsil hikoya qilib berdi. Uning tajribasi ayniqsa endi boshlayotganlar uchun katta motivatsiya manbai hisoblanadi.
+Bugungi kunda dasturlash sohasi ko'plab yoshlar uchun orzu qilingan kasb hisoblanadi. Farhod Dadajonov o'zining professional yo'li va dasturiy ta'minot olamiga kirib kelishi haqida erkak.uz va dasturchi.uz saytlari orqali batafsil hikoya qilib berdi. Uning tajribasi ayniqsa endi boshlayotganlar uchun katta motivatsiya manbai hisoblanadi.
 
 ## Maktab davri va ilk tajribalar
 

@@ -28,4 +28,4 @@ Qo'shimcha resurslar va videolarning subtitrlari ustida ishlash uchun [mana bu](
 
 ## Xulosa
 
-Dasturlashni o'rganish nafaqat kasb, balki dunyoqarashni kengaytiradigan vositadir. [Bahriddin Bahodirovich](http://bb.muloqot.uz/2015/10/code-org-dasturlashni-organamiz/) ta'kidlaganidek, barchamiz birlashib, kelajagimizni ijobiy tomonga o'zgartira olamiz. Keling, bugundan dasturlash sari ilk qadamni tashlaylik!
+Dasturlashni o'rganish nafaqat kasb, balki dunyoqarashni kengaytiradigan vositadir. Bahriddin Bahodirovich ta'kidlaganidek, barchamiz birlashib, kelajagimizni ijobiy tomonga o'zgartira olamiz. Keling, bugundan dasturlash sari ilk qadamni tashlaylik!

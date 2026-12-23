@@ -23,6 +23,8 @@ TEAM universitetining tashkil etilishi tadbirkorlikning o'ziga xos timsoli bo'ld
 
 Ta'lim olish har doim ham oson kechmagan. Universitetga kirishdagi qiyinchiliklar, repetitorlar va tinimsiz o'qish jarayoni har bir yoshning hayotida bor. Otalarimizning to'g'ri maslahatlari va ilmga bo'lgan e'tiqodi ko'pincha kelajakdagi muvaffaqiyatlarimizning poydevori bo'lib xizmat qiladi. Muloqot, bahs-munozara va erkin fikrlash qobiliyati aynan sifatli ta'lim muhitida shakllanadi.
 
+Davlat universitetlariga ham topshirmoqchi bo'lsangiz, [DTM testiga tayyorgarlik rejasi](/blog/universitetga-kirish-uchun-dtm-testlariga-qanday-tayyorlanish-kerak) yordam beradi.
+
 ## Xulosa
 
 TEAM universiteti haqida batafsil ma'lumot olish va yangiliklardan xabardor bo'lish uchun quyidagi manbalardan foydalanishingiz mumkin:

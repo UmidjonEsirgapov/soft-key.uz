@@ -21,10 +21,10 @@ IDElar odatda ma'lum bir ekotizim uchun mo'ljallangan va katta resurs talab qila
 
 ## Qanday qilib samaraliroq bo'lish mumkin?
 
-Ko'pchilik [qilishmoqda](https://wrongsideofmemphis.wordpress.com/2013/03/27/vim-speed-is-not-really-the-point/) deb o'ylaydiki, tezlik – bu asosiy maqsad emas, balki qulaylik va moslashuvchanlikdir. Agar siz [sichqoncha bilan ishlashni yaxshi biladi](http://usevim.com/2012/05/16/mouse/) deb o'ylasangiz ham, VIM sizni majburlamaydi.
+Ko'pchilik [qilishmoqda](https://wrongsideofmemphis.wordpress.com/2013/03/27/vim-speed-is-not-really-the-point/) deb o'ylaydiki, tezlik – bu asosiy maqsad emas, balki qulaylik va moslashuvchanlikdir. Agar siz sichqoncha bilan ishlashni yaxshi biladi deb o'ylasangiz ham, VIM sizni majburlamaydi.
 
 O'rganishni boshlash uchun:
-1. [vimtutor](http://www.freebsd.org/cgi/man.kz/query=vimtutor&sektion=1&apropos=0&manpath=FreeBSD+8.0-RELEASE+and+Ports) dasturini to'liq o'zlashtiring.
+1. vimtutor dasturini to'liq o'zlashtiring.
 2. O'z [vimrc](http://vim.wikia.com/wiki/Example_vimrc) faylingizni bosqichma-bosqich quring.
 3. Tajribali dasturchilarning [bir](http://stackoverflow.com/questions/726894/what-are-the-dark-corners-of-vim-your-mom-never-told-you-about), [ikki](http://stackoverflow.com/questions/597077/what-are-the-benefits-of-learning-vim) va [uch](http://stackoverflow.com/questions/1218390/what-is-your-most-productive-shortcut-with-vim) manbalaridagi maslahatlarini o'rganing.
 

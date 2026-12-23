@@ -25,4 +25,4 @@ Har bir dasturchi o'z qilayotgan ishiga "hunarmand" sifatida qarashi lozim. Agar
 
 ## Xulosa
 
-Amaliy dasturlash — bu doimiy o'rganish va o'z ustida ishlash jarayoni. O'z mahoratingizni oshirish uchun [Dasturchi.Uz](http://dasturchi.uz/plangs/amaliy-dasturiy-taminot-ishlab-chiqish-boyicha-maslahatlar/) resursidagi qo'shimcha tavsiyalar bilan tanishib chiqishni tavsiya qilamiz. Esingizda bo'lsin, sifatli dasturiy ta'minot nafaqat yaxshi kod, balki to'g'ri tanlangan arxitektura va professional yondashuv mahsulidir.
+Amaliy dasturlash — bu doimiy o'rganish va o'z ustida ishlash jarayoni. Esingizda bo'lsin, sifatli dasturiy ta'minot nafaqat yaxshi kod, balki to'g'ri tanlangan arxitektura va professional yondashuv mahsulidir.

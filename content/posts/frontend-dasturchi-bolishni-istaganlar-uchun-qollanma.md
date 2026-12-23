@@ -23,6 +23,8 @@ Internet qanday ishlashini tushunish, HTTP so'rovlari va brauzer hodisalari bila
 
 Asinxron JavaScript (Promise va async/await), zamonaviy JS frameworklari (React, Vue yoki Angular), shuningdek, responsive dizayn tamoyillarini chuqur o'rganing. Mobil qurilmalar uchun moslashuvchan veb-sahifalar yaratish bugungi kunda standart hisoblanadi. Shuningdek, CORS, WebSockets va xavfsizlik protokollari bilan tanishish sizni professional darajaga olib chiqadi.
 
+Yo'nalishni hali tanlamagan bo'lsangiz, [frontend va backend farqini](/blog/frontend-va-backend-nima) ko'rib chiqing.
+
 ## Xulosa
 
 Front-end dasturchi bo'lish bu doimiy izlanishni talab qiladi. Texnologiyalar tez o'zgaradi, shuning uchun bazaviy bilimlarni mustahkamlab, amaliyot bilan doimiy shug'ullanish juda muhim. Yuqoridagi resurslardan foydalanib, o'z yo'lingizni bugunoq boshlang!

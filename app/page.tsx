@@ -3,7 +3,22 @@ import { ArticleCard } from "@/components/ArticleCard";
 import { TopicKeyboard } from "@/components/TopicKeyboard";
 import { getAllPosts, getPostBySlug, getPostsByCategory } from "@/lib/posts";
 
-const FEATURED_SLUG = "doppix-milliy-operatsion-tizimini-tatbiq-etish-jadal-davom-etmoqda";
+const FEATURED_SLUG = "bir-million-dasturchi-sertifikat-olish";
+
+const BASICS = [
+  { slug: "dasturlash-tillari", label: "Dasturlash tillari" },
+  { slug: "algoritm-haqida-1-dars", label: "Algoritm nima?" },
+  { slug: "python-nima", label: "Python nima?" },
+  { slug: "html-nima", label: "HTML nima?" },
+  { slug: "frontend-va-backend-nima", label: "Frontend va backend" },
+  { slug: "api-nima", label: "API nima?" },
+  { slug: "git-va-github-nima", label: "Git va GitHub" },
+  { slug: "suniy-intellekt-nima-oddiy-tilda", label: "Sun'iy intellekt nima?" },
+  { slug: "neyron-tarmoq-nima", label: "Neyron tarmoq nima?" },
+  { slug: "prompt-yozish-boyicha-qollanma", label: "Prompt nima?" },
+  { slug: "operatsion-tizim-nima", label: "Operatsion tizim nima?" },
+  { slug: "kiberxavfsizlik-nima", label: "Kiberxavfsizlik nima?" },
+];
 
 function SectionHeading({ title, href, cta }: { title: string; href?: string; cta?: string }) {
   return (
@@ -63,6 +78,22 @@ export default function HomePage() {
           <ArticleCard post={featured} variant="featured" priority />
         </section>
       )}
+
+      <section className="mx-auto max-w-6xl px-4 pt-16 sm:px-6">
+        <SectionHeading title="Asoslardan boshlang" />
+        <ul className="flex flex-wrap gap-3">
+          {BASICS.map((item) => (
+            <li key={item.slug}>
+              <Link
+                href={`/blog/${item.slug}`}
+                className="keycap inline-flex h-11 items-center rounded-xl px-4 text-sm font-semibold text-ink"
+              >
+                {item.label}
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </section>
 
       <section className="mx-auto max-w-6xl px-4 pt-16 sm:px-6">
         <SectionHeading title="Yangi maqolalar" href="/blog" />

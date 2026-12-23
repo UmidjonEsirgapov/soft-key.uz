@@ -17,7 +17,7 @@ Jarayon odatda rekruter bilan bo'ladigan 30 daqiqalik qo'ng'iroqdan boshlanadi. 
 
 ## 2. Hiring Manager bilan suhbat
 
-Keyingi qadam – bevosita jamoa menejeri bilan suhbat. Bu yerda sizning *Product Sense* (mahsulotni his qilish), strategik fikrlash va tajribangiz chuqurroq tahlil qilinadi. Kompaniyaning [qanday ishga qabul qilish](https://www.facebook.com/careers/facebook-life/how-we-hire) tartiblari bilan oldindan tanishib chiqish foydali.
+Keyingi qadam – bevosita jamoa menejeri bilan suhbat. Bu yerda sizning *Product Sense* (mahsulotni his qilish), strategik fikrlash va tajribangiz chuqurroq tahlil qilinadi. Kompaniyaning qanday ishga qabul qilish tartiblari bilan oldindan tanishib chiqish foydali.
 
 ## 3. On-site intervyu va intensiv bosqich
 
@@ -30,4 +30,4 @@ Ushbu [FB PM intervyu qo'llanmasi](https://cdn.shopify.com/s/files/1/0417/7869/f
 
 ## Xulosa: Qanday muvaffaqiyatga erishish mumkin?
 
-Facebook kabi kompaniyalarda ishlash jarayoni stressli va uzoq vaqt talab qilishi mumkin. Eng muhimi – taslim bo'lmaslik. Resumeingizni sifatli tayyorlash uchun [resume shablonlaridan](https://github.com/darhonbek/resume_templates) foydalaning va [Facebook Careers](https://www.facebook.com/careers/jobs/) portalini kuzatib boring. Agar sizga ushbu yo'nalishda qo'shimcha maslahatlar kerak bo'lsa, [Nuruddin Iminoxunov](https://t.me/nuruddins) sahifasini kuzatib borishingiz mumkin. Esingizda bo'lsin: doimiy rivojlanish va to'g'ri tayyorgarlik har qanday eshikni ochishga qodir.
+Facebook kabi kompaniyalarda ishlash jarayoni stressli va uzoq vaqt talab qilishi mumkin. Eng muhimi – taslim bo'lmaslik. Resumeingizni sifatli tayyorlash uchun [resume shablonlaridan](https://github.com/darhonbek/resume_templates) foydalaning va Facebook Careers portalini kuzatib boring. Agar sizga ushbu yo'nalishda qo'shimcha maslahatlar kerak bo'lsa, [Nuruddin Iminoxunov](https://t.me/nuruddins) sahifasini kuzatib borishingiz mumkin. Esingizda bo'lsin: doimiy rivojlanish va to'g'ri tayyorgarlik har qanday eshikni ochishga qodir.

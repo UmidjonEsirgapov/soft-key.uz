@@ -1,12 +1,12 @@
 ---
-title: "Sun'iy intellekt nima? Oddiy tilda tushuntirish"
+title: "Sun'iy intellekt nima? Turlari, tarixi va qo'llanilishi"
 slug: "suniy-intellekt-nima-oddiy-tilda"
-description: "Sun'iy intellekt, machine learning, deep learning va katta til modellari nima, ular bir-biridan qanday farq qiladi va kundalik hayotda qayerda ishlatiladi."
+description: "Sun'iy intellekt nima, turlari va qisqacha tarixi. Machine learning, deep learning va katta til modellari farqi hamda AI kundalik hayotda qayerda ishlatiladi."
 date: "2026-11-01"
-updatedAt: "2026-11-01"
+updatedAt: "2026-12-23"
 categories: ["suniy-intellekt", "texnologiya"]
 tags: ["sun'iy intellekt", "machine learning", "ai", "texnologiya", "llm"]
-wordCount: 765
+wordCount: 951
 ---
 
 "Sun'iy intellekt" so'zini bugun hamma joyda eshitamiz: telefon kamerasida, tarjimonda, bank ilovasida, hatto kir yuvish mashinasining reklamasida ham. Lekin uning ortida aslida nima turibdi? Bu maqolada AI'ni sehr yoki qo'rqinchli kino qahramoni sifatida emas, balki oddiy muhandislik vositasi sifatida tushuntiramiz.
@@ -42,13 +42,35 @@ AI'ning bir qismi. Bu yerda tizim ma'lumotlardan o'rganadi. Klassik misollar: uy
 
 ### Deep learning (chuqur o'qitish)
 
-Machine learning'ning bir turi bo'lib, ko'p qatlamli neyron tarmoqlarga asoslanadi. Rasm, ovoz va matn kabi murakkab ma'lumotlar bilan ishlashda aynan deep learning katta yutuqlarga erishdi. Yuzni tanish, ovozli yordamchilar va zamonaviy tarjimonlar shu texnologiyaga tayanadi.
+Machine learning'ning bir turi bo'lib, ko'p qatlamli [neyron tarmoqlarga](/blog/neyron-tarmoq-nima) asoslanadi. Rasm, ovoz va matn kabi murakkab ma'lumotlar bilan ishlashda aynan deep learning katta yutuqlarga erishdi. Yuzni tanish, ovozli yordamchilar va zamonaviy tarjimonlar shu texnologiyaga tayanadi.
 
 ### Katta til modellari (LLM)
 
 So'nggi yillarda eng ko'p gapirilayotgan AI turi. ChatGPT, Claude, Gemini kabi yordamchilar ana shunday modellarga asoslangan. Ular ulkan hajmdagi matnlarda o'qitilgan va matnni davom ettirish, savolga javob berish, kod yozish, xulosa chiqarish kabi vazifalarni bajara oladi.
 
 LLM ham "bilmaydi", u navbatdagi so'z qaysi bo'lishi ehtimolini juda yaxshi hisoblaydi. Shuning uchun u ishonchli ohangda noto'g'ri faktni ham aytib yuborishi mumkin. Bu hodisa ingliz tilida *hallucination* deb ataladi.
+
+## Sun'iy intellekt turlari
+
+Imkoniyatiga ko'ra uch turga ajratiladi:
+
+* **Tor (zaif) AI** — bitta yoki cheklangan doiradagi vazifani bajaradi: tarjimon, yuzni tanish, shaxmat. Bugungi amaldagi tizimlar odatda shu turga kiritiladi.
+* **Umumiy AI (AGI)** — odam qila oladigan har qanday aqliy ishni bajara oladigan tizim. Uning qachon paydo bo'lishi haqida mutaxassislar bir fikrda emas.
+* **Super AI** — insondan har jihatdan ustun tizim. Hozircha faqat nazariy tushuncha.
+
+Vazifasiga ko'ra esa ikkiga bo'lish qulay: **tahlil qiluvchi** AI ma'lumotni baholaydi (spammi yoki yo'qmi), **generativ** AI yangi narsa yaratadi: matn, rasm, ovoz, kod.
+
+## Qisqacha tarixi
+
+| Yil | Voqea |
+|---|---|
+| 1950 | Alan Tyuring "mashina o'ylay oladimi?" degan savolni ko'tarib, Tyuring testini taklif qildi |
+| 1956 | Dartmut konferensiyasi, "sun'iy intellekt" atamasi soha nomiga aylandi |
+| 1997 | Deep Blue shaxmat bo'yicha jahon chempioni Garri Kasparovni yengdi |
+| 2012 | AlexNet rasm tanishda katta sakrash qildi, deep learning davri boshlandi |
+| 2016 | AlphaGo go o'yinida Li Sedolni yengdi |
+| 2017 | Transformer arxitekturasi e'lon qilindi |
+| 2022 | ChatGPT ommaga ochildi |
 
 ## Model qanday o'rganadi?
 
@@ -84,7 +106,7 @@ AI kuchli vosita, lekin uni ko'r-ko'rona ishonib bo'lmaydi:
 
 Agar AI sizni qiziqtirsa, uni ikki yo'nalishda o'rganish mumkin:
 
-1. **Foydalanuvchi sifatida.** AI yordamchilardan to'g'ri savol berib, natijani tekshirib foydalanishni o'rganing. Bu har qanday kasb egasiga foydali.
+1. **Foydalanuvchi sifatida.** AI yordamchilardan to'g'ri savol berib, natijani tekshirib foydalanishni o'rganing. Buning uchun [prompt yozish qoidalaridan](/blog/prompt-yozish-boyicha-qollanma) boshlang. Bu har qanday kasb egasiga foydali.
 2. **Muhandis sifatida.** Python, matematika asoslari va machine learning kutubxonalarini o'rganing. Bu yo'l haqida batafsil [Data Science yo'l xaritasi](/blog/data-science-yol-xaritasi) maqolamizda yozganmiz.
 
 Qaysi yo'lni tanlasangiz ham, ingliz tilini bilish katta ustunlik beradi, chunki eng yaxshi manbalar va hujjatlar asosan ingliz tilida. Bu haqda [nega dasturchi uchun xorijiy til muhim](/blog/nega-faqat-ozbek-tilini-bilgan-holda-dasturchi-bolish-mumkin-emas) maqolasida batafsil gaplashganmiz.

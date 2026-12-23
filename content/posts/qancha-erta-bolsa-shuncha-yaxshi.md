@@ -31,6 +31,8 @@ Zamonaviy dasturiy ta'minotlar yakkama-yakka emas, balki katta jamoalar tomonida
 
 Sun'iy intellekt rivojlanayotgan bir davrda mutaxassislarga talab yildan-yilga ortmoqda. Dasturlashni erta boshlagan o'quvchi [Formatdagi](https://t.me/format_mohirdev) kabi dastlabki algoritmlar bilan tanishib, o'z iqtidorini vaqtida kashf qiladi. 3-7 yillik intensiv o'qish orqali ular tengdoshlaridan ancha ilgarilab ketishlari mumkin.
 
+Kech qoldim deb o'ylayotganlar uchun [dasturchi bo'la olamanmi](/blog/aka-men-dasturchi-bola-olamanmi-degan-savolga-qanday-javob-berish-kerak) degan savolga alohida javob yozganmiz.
+
 ## Xulosa
 
 Dasturlashni o'rganish uchun hech qachon erta emas. Bu nafaqat texnologik soha, balki bola tafakkurini rivojlantiruvchi kuchli vositadir. Farzandingizga bugun dasturlash asoslarini o'rgatish orqali siz uning kelajakdagi muvaffaqiyatiga poydevor qo'yasiz.

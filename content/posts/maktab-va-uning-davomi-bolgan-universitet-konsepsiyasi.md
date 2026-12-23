@@ -9,7 +9,7 @@ tags: ["talim", "universitet", "maktab", "innovatsiya", "pedagogika"]
 wordCount: 232
 ---
 
-Bugungi kunda ta'lim maskanlarining arxitekturasidan tortib, o'qitish metodologiyasigacha bo'lgan barcha jihatlar tubdan qayta ko'rib chiqilishga muhtoj. Maktab va universitetni shunchaki bino emas, balki inson shaxsiyatini shakllantiradigan, ilmga bo'lgan ishtiyoqni uyg'otadigan muhit sifatida loyihalash zarur. [Vazirlar mahkamasi qoshidagi qo'mita litsenziya berar ekan](https://azon.uz/content/views/vazirlar-mahkamasining-yangi-qarori-noda), ta'lim muassasalarining dastur tuzishdagi mustaqilligi oshishi ijobiy qadamdir.
+Bugungi kunda ta'lim maskanlarining arxitekturasidan tortib, o'qitish metodologiyasigacha bo'lgan barcha jihatlar tubdan qayta ko'rib chiqilishga muhtoj. Maktab va universitetni shunchaki bino emas, balki inson shaxsiyatini shakllantiradigan, ilmga bo'lgan ishtiyoqni uyg'otadigan muhit sifatida loyihalash zarur. Vazirlar mahkamasi qoshidagi qo'mita litsenziya berar ekan, ta'lim muassasalarining dastur tuzishdagi mustaqilligi oshishi ijobiy qadamdir.
 
 ## Muhit va infratuzilma roli
 
@@ -17,7 +17,7 @@ O'quv dargohi minimalist, tabiiy materiallardan qurilgan, sokinlik va ijodkorlik
 
 ## O'qitish metodologiyasi va qadriyatlar
 
-Ta'lim jarayoni shunchaki ma'lumotlarni yodlatish emas, balki "o'qishni o'rganish" ko'nikmasini hosil qilishdir. Guruhli muhokamalar, insholar yozish, og'zaki imtihonlar va amaliy loyihalar nazariy bilimlarni mustahkamlaydi. [Ma'naviy qadriyatlarni himoya qilish](https://azon.uz/content/views/manaviy-quporuvchili..) doirasida, milliy an'analar va axloqiy tarbiya o'quv muhitining uzviy qismiga aylanishi shart. Sport, mehnat terapiyasi va klublar faoliyati o'quvchini har tomonlama barkamol shaxs etib tarbiyalaydi.
+Ta'lim jarayoni shunchaki ma'lumotlarni yodlatish emas, balki "o'qishni o'rganish" ko'nikmasini hosil qilishdir. Guruhli muhokamalar, insholar yozish, og'zaki imtihonlar va amaliy loyihalar nazariy bilimlarni mustahkamlaydi. Ma'naviy qadriyatlarni himoya qilish doirasida, milliy an'analar va axloqiy tarbiya o'quv muhitining uzviy qismiga aylanishi shart. Sport, mehnat terapiyasi va klublar faoliyati o'quvchini har tomonlama barkamol shaxs etib tarbiyalaydi.
 
 ## Xulosa
 

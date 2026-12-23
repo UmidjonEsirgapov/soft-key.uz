@@ -1,15 +1,37 @@
 ---
-title: "Prompt yozish: AI'dan aniq javob olishning 10 usuli"
+title: "Prompt nima? Yaxshi prompt yozish qoidasi va 10 ta usul"
 slug: "prompt-yozish-boyicha-qollanma"
-description: "ChatGPT, Claude va boshqa AI yordamchilardan sifatli javob olish uchun prompt yozish usullari: kontekst, rol, misollar, format va natijani tekshirish."
+description: "Prompt nima va uning asosiy qoidasi: rol, kontekst, vazifa. Prompt tuzishning 3 bosqichi, 10 ta amaliy usul, tayyor shablon va o'zbekcha misollar."
 date: "2026-11-01"
-updatedAt: "2026-11-01"
+updatedAt: "2026-12-23"
 categories: ["suniy-intellekt", "shaxsiy-rivojlanish"]
 tags: ["ai", "prompt", "chatgpt", "unumdorlik", "sun'iy intellekt"]
-wordCount: 539
+wordCount: 826
 ---
 
-Bir xil AI yordamchidan ikki kishi foydalanadi: biri foydali javob oladi, ikkinchisi "AI hech narsa bilmaydi" degan xulosaga keladi. Ko'pincha farq vositada emas, savolning qanday berilishida. AI'ga beriladigan topshiriq matni **prompt** deb ataladi. Quyida har qanday sohada ishlaydigan 10 ta amaliy usulni ko'rib chiqamiz.
+Bir xil AI yordamchidan ikki kishi foydalanadi: biri foydali javob oladi, ikkinchisi "AI hech narsa bilmaydi" degan xulosaga keladi. Ko'pincha farq vositada emas, savolning qanday berilishida. 
+
+## Prompt nima?
+
+**Prompt** — sun'iy intellektga beriladigan topshiriq matni: savol, buyruq yoki izoh. Uni to'g'ri tuzish ko'nikmasi *prompt engineering* (prompt-injiniring) deyiladi.
+
+## Yaxshi promptning asosiy qoidasi
+
+Asosiy qoida: **rol, kontekst va vazifani aniq yozing.** AI kim sifatida javob berishini, vaziyat qandayligini va aynan nima qilish kerakligini bilishi lozim.
+
+| Qism | Savol | Misol |
+|---|---|---|
+| Rol | Kim sifatida javob bersin? | "Sen boshlang'ich sinf o'qituvchisisan" |
+| Kontekst | Vaziyat qanday, kim uchun? | "3-sinf, bolalar kasrni birinchi marta o'rganyapti" |
+| Vazifa | Aynan nima qilsin? | "Kasrni pitsa misolida tushuntir va 5 ta savol tuz" |
+
+Prompt tuzish uch bosqichdan iborat:
+
+1. **Maqsadni aniqlang:** tayyor natija qanday bo'lishini tasavvur qiling.
+2. **Promptni yozing:** rol, kontekst, vazifa va kerakli formatni kiriting.
+3. **Tekshirib, aniqlashtiring:** javobni o'qing, kamchiligini ayting va qayta so'rang.
+
+Quyida shu qoidani amalda qo'llashning 10 ta usuli berilgan.
 
 ## 1. Kontekst bering
 
@@ -78,6 +100,46 @@ Material: [matn, kod yoki ma'lumot]
 Cheklovlar: [nima qilmaslik kerak]
 Format: [natija qanday ko'rinishda bo'lsin]
 ```
+
+## Uchta tayyor misol
+
+**Talaba uchun**
+
+```
+Sen fizika o'qituvchisisan. Men 9-sinf o'quvchisiman, Om qonunini tushunmayapman.
+Avval suv quvuri misolida tushuntir, keyin osondan qiyinga 3 ta masala ber.
+Javoblarini birdan aytma, men yechganimdan keyin tekshir.
+```
+
+**Ish xati uchun**
+
+```
+Sen tajribali ofis menejerisan. Yetkazib beruvchi tovarni 5 kun kechiktirdi.
+Unga xushmuomala, lekin qat'iy xat yoz: yangi muddatni so'ra.
+O'zbek tilida, 100 so'zdan oshmasin.
+```
+
+**O'qish uchun**
+
+```
+Quyidagi matnni 5 ta asosiy fikrga qisqartir. Matnda yo'q narsani qo'shma.
+Oxirida o'zimni tekshirishim uchun 3 ta savol yoz.
+Matn: [shu yerga qo'ying]
+```
+
+## Ko'p beriladigan savollar
+
+### Promptni qaysi tilda yozgan ma'qul?
+
+O'zbekcha yozsa ham bo'ladi, zamonaviy modellar tushunadi. Texnik mavzuda javob sayoz chiqsa, inglizcha so'rab, natijani o'zbekcha berishini ayting.
+
+### Prompt qancha uzun bo'lishi kerak?
+
+Uzunlik muhim emas, aniqlik muhim. Oddiy savolga bir gap yetadi, murakkab ishga esa yarim sahifa ham ortiqcha emas.
+
+### Promptga nimani yozish mumkin emas?
+
+Parol, karta raqami, pasport ma'lumoti va birovning shaxsiy ma'lumotlarini yozmang.
 
 ## Har doim tekshiring
 

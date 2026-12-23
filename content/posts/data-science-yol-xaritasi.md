@@ -15,7 +15,6 @@ Zamonaviy dunyoda ma'lumotlar bilan ishlash eng talabgir ko'nikmalardan biriga a
 
 Data Science ilm-fanga asoslangan soha. Sizdan matematik bo'lish talab qilinmaydi, lekin chiziqli algebra, ehtimollar nazariyasi va statistik tahlil qanday ishlashini tushunish shart.
 - O'rganish uchun: [Matematika video darslari](https://www.youtube.com/c/Matematikadarslari) va [Khan Academy](https://uz.khanacademy.org/).
-- Nazariyani mustahkamlash uchun: [pdf yuklab olish](http://staff.tiiame.uz/storage/users/186/books/ikW5jqZafDJ0l7OuUZolM2QhbEdpLZ2LnVXAa7gO.pdf).
 
 ## 2. Dasturlash tillari
 
@@ -33,7 +32,7 @@ Ma'lumotlarni qayta ishlash uchun [pandas](https://pandas.pydata.org/) eng kuchl
 
 ## 5. Machine Learning va Deep Learning
 
-Endi haqiqiy intellektual modellarni yaratish vaqti keldi. Bu bosqichda [Machine Learning turlari](https://towardsdatascience.com/machine-learning-types-2-c1291d4f04b1) haqida bilib oling va [Andrew Ng kurslarida](https://www.coursera.org/learn/machine-learning) o'qishni boshlang. Deep Learning uchun esa [PyTorch qo'llanmalari](https://pytorch.org/assets/deep-learning/Deep-Learning-with-PyTorch.pdf) hamda [Deep Learning Specialization](https://www.coursera.org/specializations/deep-learning) kurslari sizga yordam beradi.
+Endi haqiqiy intellektual modellarni yaratish vaqti keldi. Bu bosqichda [Machine Learning turlari](https://towardsdatascience.com/machine-learning-types-2-c1291d4f04b1) haqida bilib oling va [Andrew Ng kurslarida](https://www.coursera.org/learn/machine-learning) o'qishni boshlang. Deep Learning uchun esa [PyTorch qo'llanmalari](https://docs.pytorch.org/tutorials/) hamda [Deep Learning Specialization](https://www.coursera.org/specializations/deep-learning) kurslari sizga yordam beradi.
 
 ## Xulosa
 
