@@ -24,6 +24,8 @@ Internet bizga cheksiz imkoniyatlar eshigini ochdi. [uzadmin](http://uzadmin.blo
 
 O'zbek tilidagi sifatli masofaviy ta'lim materiallari kamligini inobatga olsak, xalqaro kurslarni subtitr qilish juda katta foyda beradi. Bu jarayon nafaqat o'zbek foydalanuvchilariga bilim olish imkonini beradi, balki tarjimonning ham o'sha sohadagi bilimini chuqurlashtiradi. Kurslarni tarjima qilish orqali siz nafaqat yangi atamalarni o'rganasiz, balki o'z xalqaro darajadagi sertifikatlaringizni ham boyitasiz.
 
+Oliygohga tayyorlanayotganlar uchun [test, ball va qabul saytlari](/blog/abituriyentlar-uchun-foydali-saytlar) ro'yxatini alohida tuzganmiz.
+
 ## Xulosa
 
 Onlayn ta'lim — bu o'z kelajagingizga kiritilgan eng yaxshi sarmoyadir. Internetga ulanish, ingliz yoki rus tilini boshlang'ich darajada bilish va kuchli ishtiyoq kifoya. Biz mamlakatimizda ta'lim sifatini oshirish uchun nafaqat xorijiy platformalardan foydalanishimiz, balki ushbu bilim bulog'ini o'zbek tiliga o'girib, yoshlar uchun qulayroq muhit yaratishimiz kerak. Bugun boshlang, chunki har bir o'rganilgan dars sizni yangi marralarga yaqinlashtiradi.

@@ -48,6 +48,8 @@ Ko'p abituriyentlar bilimni biladi, lekin vaqtni boshqara olmasligi yoki savol f
 
 Agar siz bilimingizni rasmiy DTM formatida sinab ko'rmoqchi bo'lsangiz, [onlayn DTM testlari](https://infoedu.uz/test) orqali fanlar bo'yicha mashq qilishingiz mumkin. Bu yerda testlarni ishlab, natijangizni kuzatib boring — bu tayyorgarlikning eng amaliy qismidir.
 
+Ro'yxatdan o'tish, blok test va ball hisoblash uchun boshqa manzillarni [abituriyentga kerak bo'ladigan saytlar](/blog/abituriyentlar-uchun-foydali-saytlar) ro'yxatidan topasiz.
+
 ## Samarali tayyorgarlik tartibi
 
 Quyidagi oddiy reja ko'p abituriyentlarga yordam beradi:
