@@ -150,3 +150,5 @@ Dasturchi bo'lsangiz, AI bilan kod yozish bo'yicha alohida tavsiyalarni [AI yord
 ## Xulosa
 
 Yaxshi prompt — bu yaxshi topshiriq. Yangi xodimga ish berayotgandek yozing: kontekst, aniq vazifa, namuna, cheklovlar va kutilgan format. Shunda AI'dan oladigan natijangiz bir necha baravar yaxshilanadi, siz esa vaqtingizni tuzatishga emas, haqiqiy ishga sarflaysiz.
+
+Bilimingizni hujjat bilan tasdiqlamoqchi bo'lsangiz, [5 million prompter kursi](/blog/suniy-intellekt-sertifikati-olish) bepul sertifikat beradi.

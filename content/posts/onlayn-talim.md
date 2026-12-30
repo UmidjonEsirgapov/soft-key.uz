@@ -15,7 +15,7 @@ Bugungi kunda universitet diplomi muvaffaqiyatning yagona kafolati emas. Google 
 
 Internet bizga cheksiz imkoniyatlar eshigini ochdi. [uzadmin](http://uzadmin.blogspot.com/2015/04/onlayn-talim.html) loyihasi ta'kidlaganidek, xalqaro tajribani o'zbek tiliga o'girish va mahalliy kontentni boyitish juda muhim. Quyidagi platformalar o'z ustingizda ishlashingiz uchun ajoyib manbalardir:
 
-1. **Coursera**: Dunyoning eng nufuzli universitetlari kurslari. Bu yerda siz Python, dasturlash va boshqa ko'plab yo'nalishlarda tahsil olib, LinkedIn profilida ko'rsatish mumkin bo'lgan xalqaro sertifikat olishingiz mumkin.
+1. **Coursera**: Dunyoning eng nufuzli universitetlari kurslari. Bu yerda siz Python, dasturlash va boshqa ko'plab yo'nalishlarda tahsil olib, LinkedIn profilida ko'rsatish mumkin bo'lgan xalqaro sertifikat olishingiz mumkin. O'zbekistondan bepul o'qish yo'llari [Coursera haqidagi maqolada](/blog/coursera-bepul-sertifikat) yozilgan.
 2. **Khan Academy**: Matematikadan tortib fan asoslarigacha bo'lgan 42 000 dan ortiq bepul darslar. Bu platforma o'z bilim bazasini mustahkamlashni istaganlar uchun juda qulay.
 3. **TED**: Yangi g'oyalar va innovatsion fikrlashni o'rganish uchun ilhom manbai. Video ma'ruzalar orqali muhandislar, olimlar va rassomlar tajribasini o'rganasiz.
 4. **Intuit**: Informatika va iqtisodiyot sohalarida 500 dan ortiq bepul kurslarni o'z ichiga olgan yirik rus tilidagi ta'lim markazi.

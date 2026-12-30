@@ -21,7 +21,7 @@ Dasturlashni o'rgatadigan saytlar ko'p, shuning uchun boshlovchi odatda bittasin
 | Sololearn | Telefonda o'rganuvchiga | Inglizcha | Qisman bepul |
 | W3Schools | Tez ma'lumot izlaganga | Inglizcha | Bepul |
 | MDN Web Docs | HTML, CSS, JavaScript'ni chuqur bilmoqchi bo'lganga | Inglizcha | Bepul |
-| aileaders.uz | O'zbekistonlik o'quvchi va talabaga | O'zbekcha interfeys | Bepul |
+| aileaders.uz | O'zbekistonlik o'quvchi va talabaga | O'zbekcha interfeys | Ko'pi bepul |
 
 ## 1. freeCodeCamp
 
@@ -49,7 +49,7 @@ Dasturlashni o'rgatadigan saytlar ko'p, shuning uchun boshlovchi odatda bittasin
 
 ## 7. aileaders.uz
 
-Sobiq "1 million dasturchi" loyihasi. O'zbekcha interfeys va hamkor platformalardagi bepul kurslar bor. Ro'yxatdan o'tish tartibi [alohida maqolada](/blog/bir-million-dasturchi-sertifikat-olish) yozilgan.
+Sobiq "1 million dasturchi" loyihasi. O'zbekcha interfeys va hamkor platformalardagi bepul kurslar bor. Ro'yxatdan o'tish tartibi [alohida maqolada](/blog/bir-million-dasturchi-sertifikat-olish), qaysi kursni tanlash esa [aileaders.uz kurslari sharhida](/blog/aileaders-kurslari) yozilgan.
 
 ## Qanday tanlash kerak?
 

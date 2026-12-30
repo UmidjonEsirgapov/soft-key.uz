@@ -3,10 +3,10 @@ title: "1 million dasturchi: ro'yxatdan o'tish va sertifikat olish"
 slug: "bir-million-dasturchi-sertifikat-olish"
 description: "1 million dasturchi loyihasi endi aileaders.uz saytida. Eski akkaunt ishlaydimi, qanday ro'yxatdan o'tiladi, sertifikat qanday olinadi va qaysi kursni tanlash kerak."
 date: "2026-12-23"
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-30"
 categories: ["oquv-kurslar", "suniy-intellekt"]
 tags: ["1 million dasturchi", "sertifikat", "bepul kurslar", "aileaders", "sun'iy intellekt"]
-wordCount: 542
+wordCount: 583
 ---
 
 "1 million dasturchi" deb qidirib, uzbekcoders.uz manziliga kirsangiz, boshqa sayt ochiladi. Bu xato emas. Loyiha yangilangan va endi **"Besh million sun'iy intellekt yetakchilari"** nomi bilan [aileaders.uz](https://aileaders.uz) manzilida ishlaydi. Quyida 2026-yil dekabr holatiga ko'ra nima o'zgargani va qanday boshlash kerakligini yozdik.
@@ -16,7 +16,7 @@ wordCount: 542
 | Savol | Javob |
 |---|---|
 | Loyiha qayerda? | aileaders.uz (uzbekcoders.uz shu yerga yo'naltiradi) |
-| Pullikmi? | Yo'q, ta'lim bepul |
+| Pullikmi? | Kurslarning ko'pi bepul, ayrimlari pullik |
 | Eski akkaunt ishlaydimi? | Ha, login va parolni bilsangiz |
 | Pasport bo'lmasa? | Tug'ilganlik haqidagi guvohnoma bilan o'tish mumkin |
 | Yordam telefoni | +998 71 203-03-43 (ichki raqam 104) |
@@ -33,7 +33,7 @@ Hukumatning 2025-yil 31-dekabrdagi 849-son qarori bilan "5 million sun'iy intell
 4. Profilingizga kirib, "Kurslar" bo'limidan o'zingizga kerakli platformani tanlang.
 5. Tanlangan platformaning o'zida ham bir marta ro'yxatdan o'ting. Sayt qoidasiga ko'ra, har bir hamkor platformada alohida ro'yxatdan o'tiladi.
 
-Bosh sahifadagi "Videoyo'riqnomalar" tugmasi bu jarayonni ekranda ko'rsatib beradi.
+Bosh sahifadagi "Videoyo'riqnomalar" tugmasi bu jarayonni ekranda ko'rsatib beradi. OneID orqali ham kirish mumkin. Parolni tiklash va kirishdagi boshqa xatolarni [aileaders.uz ga kirish yo'riqnomasida](/blog/aileaders-uz-kirish) alohida yozdik.
 
 ## Ko'p uchraydigan muammolar
 
@@ -66,7 +66,11 @@ Profildagi ism-familiyangiz pasportdagidek yozilganiga oldindan e'tibor bering. 
 
 > Internetda "tayyor sertifikat" yoki test javoblarini sotadiganlar uchraydi. Bunday sertifikat ish suhbatidagi birinchi amaliy savoldayoq o'zini oqlamaydi, pasport ma'lumotlaringizni begonaga berish esa xavfli.
 
+Eng tez olinadigani — [5 million prompter kursining sun'iy intellekt sertifikati](/blog/suniy-intellekt-sertifikati-olish). Xalqaro nomi bor hujjat kerak bo'lsa, [Coursera'da bepul o'qish yo'llarini](/blog/coursera-bepul-sertifikat) ko'ring. Pullik xalqaro imtihon topshirsangiz, [xarajatning bir qismini davlatdan qaytarib olasiz](/blog/it-sertifikat-xarajatini-qaytarish).
+
 ## Qaysi kursdan boshlagan ma'qul?
+
+Quyida qisqa tavsiya. Platformalar bo'yicha to'liq taqqoslash [aileaders.uz kurslari haqidagi maqolada](/blog/aileaders-kurslari).
 
 - **Dasturlashni umuman bilmasangiz:** Python yoki veb asoslari (HTML, CSS). Avval [dasturlash tillari haqidagi maqolani](/blog/dasturlash-tillari) o'qib, yo'nalish tanlang.
 - **Ofis ishi yoki o'qituvchilik bilan shug'ullansangiz:** sun'iy intellektdan foydalanish va prompt yozish kursi. Tayyorgarlik uchun [prompt yozish qo'llanmamiz](/blog/prompt-yozish-boyicha-qollanma) bor.

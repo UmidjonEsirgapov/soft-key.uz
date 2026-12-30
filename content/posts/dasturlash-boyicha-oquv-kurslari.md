@@ -25,3 +25,5 @@ O'z kuchingiz bilan o'rganish qiyin va uzoq vaqt talab qilishi mumkin. Shu sabab
 Dasturlash kursini tanlayotganda nafaqat yo'nalishga, balki mentorlarning tajribasi va kurs dasturining dolzarbligiga e'tibor bering. Texnologiyalar tez o'zgarib bormoqda, shuning uchun ham nazariya, ham amaliyot uyg'unlashgan joylarda o'qish muhim.
 
 Xulosa qilib aytganda, dasturchilik – bu doimiy izlanish talab qiladigan kasb. Tanlangan kurs sizga faqatgina "poydevor" qurib beradi, qolgan muvaffaqiyat esa sizning sabr-toqatingiz va muntazam mashq qilishingizga bog'liq.
+
+Kurs sizni xalqaro IT-sertifikatga tayyorlasa, to'lov hujjatlarini saqlab qo'ying: sertifikat olganingizdan keyin [xarajatning 30–100 foizini davlatdan qaytarish](/blog/it-sertifikat-xarajatini-qaytarish) mumkin.
